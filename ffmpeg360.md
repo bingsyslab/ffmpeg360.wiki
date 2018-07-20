@@ -1,7 +1,14 @@
-# ffmpeg360
 ffmpeg360 is a tool we created for converting 360-degree images and videos between various projection schemes including equirectangular, standard cube, offset cube, equi-angular cube, and our proposed MiniView layout. 
-
 Given any supported input projection schemes, it can also render views in rectilinear projection. 
+
+The master branch contains our code. It needs to be merged with the main FFmpeg repository to compile. 
+For your convenience, we have merged our code with ```be502ec6cde004e1fa05643282939bf3a1507922```. 
+After merging, you also need to change the file:
+```libavfilter/allfilters.c```
+by adding the following line:
+```
+extern AVFilter ff_vf_project;
+```
 
 # How to compile
 ## Mac instructions
