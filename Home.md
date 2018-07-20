@@ -4,12 +4,14 @@ Given any supported input projection schemes, it can also render views using the
 
 The **master** branch contains our code. It needs to be merged with the main FFmpeg repository to compile. 
 For your convenience, we have merged our code with ```be502ec6cde004e1fa05643282939bf3a1507922``` in the **merged-with-ffmpeg** branch. 
-After merging, you also need to change the file:
+
+After merging, you need to change the file:
 ```libavfilter/allfilters.c```
 by adding the following line:
 ```
 extern AVFilter ff_vf_project;
 ```
+You also need to change file: ```libavfilter/Makefile``` to add ```gl_utils.h``` to ```HEADERS``` and add ```gl_utils.o``` to ```OBJS```.
 
 # How to compile
 ## Mac instructions
