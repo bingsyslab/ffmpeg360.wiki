@@ -13,7 +13,7 @@ extern AVFilter ff_vf_project;
 ```
 You also need to make three changes to the file: ```libavfilter/Makefile```:
 1. add ```gl_utils.h``` to ```HEADERS``` 
-2. add ```gl_utils.o``` to ```OBJS```.
+2. add ```gl_utils.o``` to ```OBJS```
 3. add ```OBJS-$(CONFIG_PROJECT_FILTER)                += vf_project.o```
 # How to compile
 ## Mac instructions
