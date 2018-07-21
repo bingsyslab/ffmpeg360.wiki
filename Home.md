@@ -1,5 +1,5 @@
 # ffmpeg360 
-ffmpeg360 is a tool we created for converting 360-degree images and videos between various projection schemes including equirectangular, standard cube, offset cube, equi-angular cube (eac), and our proposed MiniView layout. 
+ffmpeg360 is a tool for converting 360-degree images and videos between various projection schemes including equirectangular, standard cube, offset cube, equi-angular cube (eac), and our proposed MiniView layout. 
 Given any supported input projection schemes, it can also render views using the rectilinear projection. 
 
 The **master** branch contains our code. It needs to be merged with the main FFmpeg repository to compile. 
